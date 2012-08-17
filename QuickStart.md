@@ -3,11 +3,11 @@ This is the bare minimum for getting the bot up and running.
 ##Downloading##
 Get the code either by cloning it:
 
-> $ hg clone ssh://hg@bitbucket.org/msl0t/ircsharp
+> $ git clone git://github.com/mslot/IRCSharp.git
 
 Or by downloading the source:
 
-> $ wget https://bitbucket.org/msl0t/ircsharp/get/722adaafd4d8.zip
+> $ wget https://github.com/mslot/IRCSharp/zipball/master
 
 ##Configuring the robot##
 I have made a simple console runner for the bot, located at:
