@@ -1,1 +1,1 @@
-Welcome to the IRCSharp wiki!
+This wiki will be expanded during the development of the bot. For now it only contains a [quick start](https://github.com/mslot/IRCSharp/wiki/QuickStart).
