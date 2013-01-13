@@ -44,10 +44,12 @@ namespace UserdefinedCommandExample
 			}
 
 			IRCSharp.Kernel.Security.User userRead;
-			base.authenticationProvider.MayUserWriteToCommand(query.From, "hello", out userRead);
+			base.authenticationProvider.MayUserReadFromCommand(query.From, "hello", out userRead);
 			{
 
 			}
+
+			//Execute rights is handled by the system, and can not yet be overruled.
 
 			//This is how you get the parameters from the query
 			Console.WriteLine("hello from command: " + query.CommandName);
@@ -63,6 +65,7 @@ namespace UserdefinedCommandExample
 			//here we can run code that should only run once, when the command is initiated. This happens when the bot is starting up.
 		}
 	}
+}
 ```
 
 The name of the command is defined by the UserdefinedCommand attribute. The Execute method is the piece of code that is going to be executed when the command is invoked. The prefix for invoking userdefined commands is '!', so this command is going to be invoked like this
