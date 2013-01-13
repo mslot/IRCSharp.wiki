@@ -49,7 +49,7 @@ namespace UserdefinedCommandExample
 
 			}
 
-			//Execute rights is handled by the system if using the IRCSharp.Kernel.SecureManager.
+			//Execute rights is handled by the system if using the IRCSharp.Kernel.Manager.SecureManager.
 
 			//This is how you get the parameters from the query
 			Console.WriteLine("hello from command: " + query.CommandName);
