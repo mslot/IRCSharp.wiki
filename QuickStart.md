@@ -1,6 +1,7 @@
 This is the bare minimum for getting the bot up and running.
 
 ##Downloading##
+
 Get the code either by cloning it:
 
 > $ git clone git://github.com/mslot/IRCSharp.git
@@ -10,6 +11,7 @@ Or by downloading the source:
 > $ wget https://github.com/mslot/IRCSharp/zipball/master
 
 ##Configuring the robot##
+
 I have made a simple console runner for the bot, located at:
 
 > /IRCSharp.ConsoleRunner/
@@ -18,6 +20,7 @@ In this directory you will find an App.config where you can configure the name o
 When this is done, compile the code, either by running msbuild on the .sln file or open the solution in Visual Studio and compile it. Then it should run.
 
 ##Extending##
+
 It is pretty easy to develop custom commands to the robot. All you have to do is:
 
 * Create a class library project
