@@ -1,6 +1,6 @@
 This is the bare minimum for getting the bot up and running.
 
-##Downloading##
+# Downloading
 
 Get the code either by cloning it:
 
@@ -10,7 +10,7 @@ Or by downloading the source:
 
 > $ wget https://github.com/mslot/IRCSharp/zipball/master
 
-##Configuring the robot##
+# Configuring the robot
 
 I have made a simple console runner for the bot, located at:
 
@@ -19,7 +19,7 @@ I have made a simple console runner for the bot, located at:
 In this directory you will find an App.config where you can configure the name of the bot,  which channels to listen on, what server to connect to etc. It should be self-explanatory.
 When this is done, compile the code, either by running msbuild on the .sln file or open the solution in Visual Studio and compile it. Then it should run.
 
-##Extending##
+# Extending
 
 It is pretty easy to develop custom commands to the robot. All you have to do is:
 
